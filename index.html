@@ -3,36 +3,53 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Accessible Photo Gallery</title>
-  <link rel="stylesheet" href="css/gallery.css">
+  <title>Responsive Nature Photo Gallery</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <header>
-    <h1>Accessible Nature Photo Gallery</h1>
+    <h1>Responsive Nature Photo Gallery</h1>
+    <p>A responsive photo showcase adapting to mobile, tablet, desktop screens, and user display preferences.</p>
   </header>
 
   <main>
-    <h2>Selected Image</h2>
-    <div id="image">
-      Hover over or focus on an image below to display here.
-    </div>
+    <p>Explore landscapes, forests, mountains, and coastal views designed with accessible contrast and fluid layout rules.</p>
 
-    <h2>Thumbnails</h2>
-    <div class="gallery-grid">
-      <img class="preview" src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=600" alt="Snowy mountain peak reflected in a calm alpine lake" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+    <section class="gallery" aria-label="Photo gallery">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800" alt="Snow-covered mountain peaks reflecting in a still alpine lake">
+        <figcaption>Alpine Lake Reflection</figcaption>
+      </figure>
 
-      <img class="preview" src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600" alt="Sunbeams shining through green trees in a dense forest" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800" alt="Sunlight filtering through tall green forest trees">
+        <figcaption>Morning Forest Light</figcaption>
+      </figure>
 
-      <img class="preview" src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=600" alt="Morning mist rolling over green hills" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=800" alt="Low mist drifting over rolling green hills at dawn">
+        <figcaption>Misty Ridge</figcaption>
+      </figure>
 
-      <img class="preview" src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=600" alt="Hiker standing above a wide mountain valley" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=800" alt="Person standing on a rocky overlook above a wide valley">
+        <figcaption>Valley Overlook</figcaption>
+      </figure>
 
-      <img class="preview" src="https://images.unsplash.com/photo-1426604966848-d7adac402bff?w=600" alt="Rocky cliffs and evergreen trees in a scenic valley" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1426604966848-d7adac402bff?w=800" alt="Steep granite cliffs and evergreen trees in daylight">
+        <figcaption>Granite &amp; Pine</figcaption>
+      </figure>
 
-      <img class="preview" src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600" alt="Calm turquoise mountain lake surrounded by hills" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
-    </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=800" alt="Calm turquoise mountain water surrounded by forested slopes">
+        <figcaption>Turquoise Waters</figcaption>
+      </figure>
+    </section>
   </main>
 
-  <script src="js/gallery.js"></script>
+  <footer>
+    <p>Final Responsive Design Project — Created for peer review and accessibility testing.</p>
+  </footer>
 </body>
 </html>
